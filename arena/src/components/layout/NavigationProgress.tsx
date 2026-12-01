@@ -1,5 +1,5 @@
 import { useContext, useEffect, useState } from 'react';
-import { UNSAFE_DataRouterStateContext } from 'react-router';
+import { UNSAFE_DataRouterNavigationContext } from 'react-router';
 
 // Quiet pending indicator for route transitions. React Router keeps the
 // current page rendered while the next route's chunk loads, which is correct —
@@ -8,12 +8,13 @@ import { UNSAFE_DataRouterStateContext } from 'react-router';
 // the top of the content column. Sweep animation is disabled under
 // prefers-reduced-motion via .arena-nav-progress in global.scss.
 //
-// Reads the data-router state context directly (instead of useNavigation) so
-// the shell still renders under plain <MemoryRouter> test harnesses, where no
-// data router exists and useNavigation would throw.
+// Reads the data-router navigation context directly (instead of useNavigation)
+// so the shell still renders under plain <MemoryRouter> test harnesses, where
+// no data router exists and useNavigation would throw. React Router 8.5 moved
+// `navigation` off UNSAFE_DataRouterStateContext onto this context.
 export function NavigationProgress({ delayMs = 150 }: { delayMs?: number }) {
-  const routerState = useContext(UNSAFE_DataRouterStateContext);
-  const pending = (routerState?.navigation.state ?? 'idle') !== 'idle';
+  const navigationState = useContext(UNSAFE_DataRouterNavigationContext);
+  const pending = (navigationState?.navigation.state ?? 'idle') !== 'idle';
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
