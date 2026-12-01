@@ -11,7 +11,7 @@
     "node": ">=22.13.0"
   },
   "dependencies": {
-    "@tangle-network/agent-eval": "1.0.17",
+    "@tangle-network/agent-eval": "2.0.29",
     "@tangle-network/agent-runtime": "3.0.32",
     "vega": "^6.2.0",
     "vega-lite": "^6.4.3"
