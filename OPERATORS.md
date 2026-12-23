@@ -96,7 +96,7 @@ The first run prints your operator address. Fund it, then register:
 2. **Stake** — at least 1 TNT (token
    `0x62b3407a22e50183b1055e54d70ee21f59bf865b` on Base Sepolia). There is no
    public TNT faucet on testnet; request it from the Tangle team
-   ([Discord](https://discord.gg/tangle) or hello@tangle.tools).
+   ([Discord](https://discord.com/invite/cv8EfJu3Tn) or hello@tangle.tools).
 
 ```bash
 sudo ./deploy/operator-install.sh --register --request-service

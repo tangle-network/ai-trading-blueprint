@@ -279,7 +279,7 @@ if (( FRESH_KEY )); then
     1. Base Sepolia ETH for gas (~0.01 ETH): https://www.alchemy.com/faucets/base-sepolia
     2. >= $STAKE_AMOUNT wei of TNT ($TNT_TOKEN) for the operator stake.
        Testnet TNT has no public faucet — request it from the Tangle team
-       (https://discord.gg/tangle or hello@tangle.tools).
+       (https://discord.com/invite/cv8EfJu3Tn or hello@tangle.tools).
 
 EOF
 fi
